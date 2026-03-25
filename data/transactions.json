@@ -1,0 +1,12 @@
+[
+    {
+        "transaction_id": "TXN001",
+        "book_id": "BK001",
+        "student_id": "STU001",
+        "issue_date": "2026-03-25",
+        "due_date": "2026-04-08",
+        "return_date": null,
+        "fine_amount": 0.0,
+        "status": "ISSUED"
+    }
+]

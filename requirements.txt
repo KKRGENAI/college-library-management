@@ -1,0 +1,24 @@
+# =============================================================
+# requirements.txt
+# PROJECT: College Library Management System
+# DEVELOPED BY: KKR Gen AI Innovations
+# =============================================================
+#
+# GOOD NEWS! This project uses ONLY Python's built-in standard library.
+# No external packages need to be installed!
+#
+# Python Built-in Modules Used:
+#   - json          : For saving/loading data as JSON files
+#   - os            : For file/folder operations and clearing screen
+#   - sys           : For exiting the application
+#   - datetime      : For date operations (issue date, due date, fine calculation)
+#   - dataclasses   : For creating clean data model classes
+#   - typing        : For type hints (List, Optional)
+#
+# REQUIREMENT:
+#   Python 3.7 or higher
+#
+# To check your Python version, run:
+#   python --version
+#   OR
+#   python3 --version

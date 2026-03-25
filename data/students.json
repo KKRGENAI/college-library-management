@@ -1,0 +1,11 @@
+[
+    {
+        "student_id": "STU001",
+        "name": "Ravi Kumar",
+        "email": "ravi@college.edu",
+        "phone": "9876543210",
+        "branch": "CSE",
+        "year": 2,
+        "books_issued": []
+    }
+]
